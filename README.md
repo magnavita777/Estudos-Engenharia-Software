@@ -6,9 +6,10 @@ Tenho formação técnica em Eletrotécnica e Logística e experiência operacio
 
 ## Projetos
 
-- **[Análise de vendas em Python](projetos/analise-de-vendas/)** — SQLite e pandas para tratar dados, calcular faturamento e ticket médio por categoria e gerar gráficos com Matplotlib/Seaborn.
-- **[Sistema de biblioteca em Python](projetos/sistema-de-biblioteca/)** — cadastro, busca e listagem de livros com classe, validação de entrada e gráfico de exemplares por gênero.
-- **[Modelagem de processos](projetos/modelagem-de-processos/)** — fluxo de viagens corporativas em BPMN 2.0 e diagrama de casos de uso UML para controle de hotel.
+- **[Gerador de senhas em Python](projetos/gerador-de-senhas/)**: gera senhas aleatórias com o tamanho que o usuário escolher, misturando letras, números e símbolos.
+- **[Sistema de biblioteca em Python](projetos/sistema-de-biblioteca/)**: cadastro, busca e listagem de livros com classe, validação de entrada e gráfico de exemplares por gênero.
+- **[Modelagem de processos](projetos/modelagem-de-processos/)**: fluxo de viagens corporativas em BPMN 2.0 e diagrama de casos de uso UML para controle de hotel.
+- **[Análise de vendas em Python](projetos/analise-de-vendas/)**: SQLite e pandas para tratar dados, calcular faturamento e ticket médio por categoria e gerar gráficos com Matplotlib/Seaborn.
 
 ## Estudos
 
