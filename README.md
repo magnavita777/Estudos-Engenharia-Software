@@ -4,11 +4,11 @@ Sou Kayke Magnavita, estudante de Engenharia de Software na Anhanguera (2º seme
 
 Tenho formação técnica em Eletrotécnica e Logística e experiência operacional com conferência, estoque, faturamento e sistema ERP. Aqui reúno projetos e estudos da faculdade.
 
-## Projetos acadêmicos
+## Projetos
 
-- **Análise de vendas em Python** — consultas em SQLite e análise com pandas, com faturamento, ticket médio e gráficos. ([relatório](analise-de-vendas-python.pdf))
-- **Sistema de biblioteca em Python** — cadastro e busca de livros, com classe e validação de dados. ([relatório](sistema-de-biblioteca-python.pdf))
-- **Modelagem de processos** — diagramas em BPMN 2.0 e UML. ([relatório](modelagem-bpmn-viagens-corporativas.pdf))
+- **[Análise de vendas em Python](projetos/analise-de-vendas/)** — SQLite e pandas para tratar dados, calcular faturamento e ticket médio por categoria e gerar gráficos com Matplotlib/Seaborn.
+- **[Sistema de biblioteca em Python](projetos/sistema-de-biblioteca/)** — cadastro, busca e listagem de livros com classe, validação de entrada e gráfico de exemplares por gênero.
+- **[Modelagem de processos](projetos/modelagem-de-processos/)** — fluxo de viagens corporativas em BPMN 2.0 e diagrama de casos de uso UML para controle de hotel.
 
 ## Estudos
 
