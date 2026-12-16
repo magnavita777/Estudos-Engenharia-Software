@@ -1,6 +1,7 @@
 import random
 import string
 
+# letras + numeros + simbolos
 caracteres = string.ascii_letters + string.digits + string.punctuation
 
 tamanho = int(input("Quantos caracteres? "))
